@@ -1,0 +1,101 @@
+{
+  "kit": "spaces-kit",
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "ADD-PROMPT.md",
+      "sha256": "be5024ef34958b5efcf3e85cf3e3f89c0f37c5a58683e79078395ef35be305f3",
+      "bytes": 1481
+    },
+    {
+      "path": "BUILD-PROMPT.md",
+      "sha256": "0f9401299d6211bf03030c735ca657cfa2ab217cca1a97672dbbd3428ad25e44",
+      "bytes": 4755
+    },
+    {
+      "path": "CATALOG.md",
+      "sha256": "3b75993685502e220418970e09991f8ae06402ebb2fd625913d059fc5d6fccfa",
+      "bytes": 7082
+    },
+    {
+      "path": "EXECUTOR.md",
+      "sha256": "1f68f5dde9407322b2d9c60370f7695c09dd1d78e03e466df55abfd99df67436",
+      "bytes": 1601
+    },
+    {
+      "path": "KEYS.md",
+      "sha256": "62ddd4cb7c2d5d3bb756d6ec5f18f460f8b4c2102d454da05c44208806b44047",
+      "bytes": 2768
+    },
+    {
+      "path": "ONBOARDING-AUDIT.md",
+      "sha256": "e9f6104668c1951f4be69c83a743a9800fe66a3b9a0c3ee9e85a65763df1ec21",
+      "bytes": 3779
+    },
+    {
+      "path": "README.md",
+      "sha256": "552a0a3e0fb7ad0bb82b228ede614383cbe1b35075c13f263f31ed9d7048a6db",
+      "bytes": 8444
+    },
+    {
+      "path": "SCHEMA.md",
+      "sha256": "810ffef4cd3715d78065a7c647a7a0e50b97485f6ae062824c821b8d2a41c0b9",
+      "bytes": 3073
+    },
+    {
+      "path": "SPACES-SCOPED-PROMPT.md",
+      "sha256": "1319fd9150e3de032168bac05493dd6a493d83052ffd4195d1ea156c860e01bb",
+      "bytes": 3440
+    },
+    {
+      "path": "SPEC.md",
+      "sha256": "9a761019eea3d0fb9a49453d235e2e8bf4a1136d83292b004840d5e12a6816e9",
+      "bytes": 4353
+    },
+    {
+      "path": "VERSION",
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03",
+      "bytes": 6
+    },
+    {
+      "path": "screenshots/01-home-desktop.png",
+      "sha256": "b39de4ee0b04a5ebe15975b641784f57ddd74505b100d53ee873608679af6a29",
+      "bytes": 442890
+    },
+    {
+      "path": "screenshots/02-filter-realtors.png",
+      "sha256": "b39de4ee0b04a5ebe15975b641784f57ddd74505b100d53ee873608679af6a29",
+      "bytes": 442890
+    },
+    {
+      "path": "screenshots/03-add-modal-thank-you-engine.png",
+      "sha256": "29e9390a92884f46fe659bd124deea7d4ba43e618c434a0abe8943c33801f955",
+      "bytes": 333946
+    },
+    {
+      "path": "screenshots/04-share-copy-prompt.png",
+      "sha256": "bf754b9df0e6862f38fae098d25e8452d8a375fee2dd49c25693e6481df27e91",
+      "bytes": 198604
+    },
+    {
+      "path": "screenshots/05-home-mobile.png",
+      "sha256": "b1e5cf32b90a5f7fa5cebfbf86de8433979fc0644a119871ed7c898a27dabe55",
+      "bytes": 159093
+    },
+    {
+      "path": "screenshots/README.md",
+      "sha256": "2b5a7f6a7e8602b49195405adfa99863a237a289fe9a9053f21bb69265d7b548",
+      "bytes": 1078
+    },
+    {
+      "path": "skills/onboarding-helper/SKILL.md",
+      "sha256": "24fa8d65760955323a5441139ca4114bf3ef9b1e1b19d5239f0eb31ec25922df",
+      "bytes": 10836
+    },
+    {
+      "path": "skills/onboarding-helper/skill.yaml",
+      "sha256": "3e86ca84a07993419e7b3d1a04579e5ee395709ba9a8a9f94a85212373373d3c",
+      "bytes": 330
+    }
+  ]
+}

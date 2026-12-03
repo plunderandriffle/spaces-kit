@@ -1,0 +1,5 @@
+name: onboarding_helper
+title: Onboarding Helper
+description: Prepares the right handover for a new member based on the Space they are starting with — scoped prompt-only handovers for Spaces that run in Muse alone, the full Day-0 packet plus kit link for full-route Spaces.
+category: Work and knowledge
+include_in_prompt: false
