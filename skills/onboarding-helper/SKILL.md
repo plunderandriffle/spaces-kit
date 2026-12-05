@@ -118,15 +118,16 @@ line back from the file you actually read.
    paste block, as one sendable message.
 
 *Proof the step closed:* the leak check — search the assembled handover
-for the full-route terms (bridge, unlock, Board, Mission Control,
+for the full-route terms (five unlocks, Board, Mission Control build,
 /build, Skillsync) and for ANY $19 / Grow / Find Leads upgrade pitch.
-Zero hits, or the handover does not ship. **One named exception
-(Dave, 2026-12-03):** the Thank You Engine variant's own offer step
-may name Fish Audio and Agent37 as quiz-matched starter-offer
-recommendations Muse offers to sign the member up for — that is
-part of that Space's scoped flow now, not a full-route leak. The
-upgrade rule still binds absolutely: no paid-package ask anywhere
-in a scoped handover.
+Zero hits, or the handover does not ship. **Named exceptions (Dave,
+2026-12-03):** (a) the Thank You Engine variant's own bridge-lite
+connect (attribution + signup-link resolution + own-code save) is
+part of that Space's scoped flow, not a leak; (b) its offer step may
+name Fish Audio and Agent37 as quiz-matched starter-offer
+recommendations Muse offers to sign the member up for. The upgrade
+rule still binds absolutely: no paid-package ask anywhere in a
+scoped handover.
 
 ### Step 3B — Full assembly (e.g. Super Muse Studios, Mission Control 2)
 
@@ -153,8 +154,9 @@ the only placeholders left.
 
 Hand the giver, alongside the handover itself, three short lines:
 
-- **Depth + why:** "Scoped — Thank You Engine runs in their Muse
-  alone; no P&R setup" (or "Full — this Space rides the whole route").
+- **Depth + why:** "Scoped — Thank You Engine runs in their Muse,
+  with one bridge-lite connect for attribution only; no P&R setup, no
+  unlocks" (or "Full — this Space rides the whole route").
 - **First proof:** the entry's day-0 win, in one line, so the giver
   knows what "it worked" looks like.
 - **Fill-ins remaining:** the exact spots still holding placeholders.
@@ -165,9 +167,11 @@ The handover worked only when the member's side proves it:
 
 - **Scoped:** the member's Muse reports the Space's own first-proof
   state — for Thank You Engine: list connected + cleaned count shown,
-  Thanks.io account connected, first drafts presented (send happens
-  only on the member's approval, which is theirs to give, not a check
-  the giver runs).
+  Thanks.io account connected, first drafts presented, **the member's
+  own affiliate code saved + read back (`list_my_offers`)**, and
+  **the Muse Mail address confirmed** (send happens only on the
+  member's approval, which is theirs to give, not a check the giver
+  runs).
 - **Full:** the member's Muse runs the connection reads
   (`check_my_unlock`, `list_my_offers`, `get_account`) on the member's
   own record and quotes them back — the packet's own check.
