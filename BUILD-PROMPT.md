@@ -1,5 +1,7 @@
 # BUILD-PROMPT — rebuild the Spaces storefront in your own Muse
 
+> **Receiving Muse — view `screenshots/` FIRST** (captions in `screenshots/README.md`) before building, and match your build to those real captures: layout, tabs/flows, states, and mobile shape. The screenshots are the visual spec; the text files are the functional spec.
+
 Paste this whole prompt into your Muse. It rebuilds the Spaces page
 (the Muse Factory storefront) from this kit. Ground rules first, then
 the Onboarding Audit (Steps 0–1), then the build, one verification per

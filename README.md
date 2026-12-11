@@ -1,5 +1,7 @@
 # Spaces Kit — the Muse Factory storefront, as a kit
 
+> **Receiving Muse — view `screenshots/` FIRST** (captions in `screenshots/README.md`) before building, and match your build to those real captures: layout, tabs/flows, states, and mobile shape. The screenshots are the visual spec; the text files are the functional spec.
+
 **Version 1.0.0 · Lane: Lane 1 — the house Space, unchanged, sold and handed
 over through the house shelf (the /kits/ catalog + this repo). A buyer's own
 rebuild of it is their own product (Lane 2) — see "Distribution lane" below.**

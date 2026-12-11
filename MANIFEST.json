@@ -9,8 +9,8 @@
     },
     {
       "path": "BUILD-PROMPT.md",
-      "sha256": "0f9401299d6211bf03030c735ca657cfa2ab217cca1a97672dbbd3428ad25e44",
-      "bytes": 4755
+      "sha256": "8a2515f73d2c0b6962417f903ee4b01b49713d36dd5a5e04a757b170ea86eeda",
+      "bytes": 5030
     },
     {
       "path": "CATALOG.md",
@@ -34,8 +34,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "552a0a3e0fb7ad0bb82b228ede614383cbe1b35075c13f263f31ed9d7048a6db",
-      "bytes": 8444
+      "sha256": "64e77608cba8e39c5023eb4bc23f122214405f8bd9584d1716a8d1b197822129",
+      "bytes": 8719
     },
     {
       "path": "SCHEMA.md",
@@ -63,11 +63,6 @@
       "bytes": 442890
     },
     {
-      "path": "screenshots/02-filter-realtors.png",
-      "sha256": "b39de4ee0b04a5ebe15975b641784f57ddd74505b100d53ee873608679af6a29",
-      "bytes": 442890
-    },
-    {
       "path": "screenshots/03-add-modal-thank-you-engine.png",
       "sha256": "29e9390a92884f46fe659bd124deea7d4ba43e618c434a0abe8943c33801f955",
       "bytes": 333946
@@ -84,8 +79,8 @@
     },
     {
       "path": "screenshots/README.md",
-      "sha256": "2b5a7f6a7e8602b49195405adfa99863a237a289fe9a9053f21bb69265d7b548",
-      "bytes": 1078
+      "sha256": "d2f06cf30fd439e648974987ab06fed6750f2d650ac52e4f28c6a0e9ee326fc5",
+      "bytes": 1198
     },
     {
       "path": "skills/onboarding-helper/SKILL.md",
